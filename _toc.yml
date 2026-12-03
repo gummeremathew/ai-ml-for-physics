@@ -2,5 +2,6 @@ format: jb-book
 root: intro
 chapters:
   - file: syllabus
+  - file: resources
   - file: clustering_lecture
   - file: swissroll
