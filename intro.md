@@ -1,6 +1,6 @@
-# AI for Physics
+# AI/ML for Physics
 
-Welcome to the course site for **AI for Physics**, a new course in the CWRU Department of Physics.
+Welcome to the course site for **AI/ML for Physics**, a new course in the CWRU Department of Physics.
 
 ## About the course
 
@@ -16,6 +16,6 @@ See the [syllabus](syllabus.md) for units, prerequisites, and course policies.
 
 This course is being developed as a senior project in the CWRU Physics department. Where possible, exercises use real data and problems from CWRU faculty, so the work reflects what people in the department are actually doing. These are supplemented with public datasets from outside CWRU.
 
-**Course development team:** Mathew C. Gummere, Jeanpun (Mai) Antarasen, and Hriday, advised by Professor Martens.
+**Course development team:** Mathew C. Gummere, Jeanpun (Mai) Antarasen, and Hriday Joni, advised by Professor Martens.
 
-This site is a work in progress. Materials will be added unit by unit ahead of the planned Spring 2027 pilot.
+This site is a work in progress. Materials will be added unit by unit ahead of the planned Fall 2027 pilot.
