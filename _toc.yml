@@ -3,4 +3,3 @@ root: intro
 chapters:
   - file: syllabus
   - file: clustering_lecture
-  - file: clustering_assignment_student
