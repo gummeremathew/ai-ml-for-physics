@@ -1,4 +1,4 @@
-Here some material related to physic and AI
+Below are some helpful materials and resources:
 
 **The NSF AI Institute for Artificial Intelligence and Fundamental Interactions (IAIFI)**  
 Mike Martens has attended the IAIFA summer workshop for 4 of the past 5 years. The focus of the institute is the intersection of Physics and AI: How to use AI to solve physics problems and how to use physics to understand and optimize AI. The website is [iaifi.org](http://iaifi.org) 
