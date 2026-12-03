@@ -45,45 +45,6 @@ https\://theaisummer.com/diffusion-models/
 Clustering and CNN  
 [https\://www\.mdpi.com/2313-433X/12/2/70](https://www.mdpi.com/2313-433X/12/2/70)
 
-**Course Plan/Outline:**  
-The course will consist of approximately six units, each focused on a single tool or topic. Units  
-likely to be included are:
-
-1\. Data preparation/Coding Skills/Classical Machine Learning
-
-* Clustering: intro level, this will build into data prep w filtering  
-* PCA/dimensionality reduction  
-* perceptron/activation function  
-* What physical examples could be valid here?  
-* Dense neural network multilayer perceptron   
-* Transformer architecture  
-* Bayes classification
-
-
-2\. Neural networks
-
-* **including math hessian/activation function**  
-  * **Mai previous hw to work off of**  
-* structure of neural networks  
-* **CNN**  
-* **Physics-informed neural networks (possible own chapter)**  
-  * **solving a forward problem**  
-  * **inverse problem is more difficult**  
-  * **show how loss function is determined by physical equations/quantities related to CNN?**  
-    
-
-3\. Diffusion models/GenAI Frontier
-
-* **Hinczewski’s example**  
-* collider simulations, for really complicated equations and replacing monte carlo simulations  
-* Ising simulation as an example?  
-* Hridoy’s idea on denoising using diffusion mode  
-* Simulation based inference
-
-where does a transformer fit in? small unit on using LLM/Agent? vocab in the field? claude code/open claw/hermes bots/agents
-
-For each unit seek to have lectures, assignments for students (homework), in class short conceptual quizzes.
-
 https\://www\.cambridge.org/core/books/generative-ai-and-stochastic-thermodynamics/A462AB4186719C2D4EBCC1F58A5D5764
 
 [https\://ictp.global/topics/44899/events/225149](https://ictp.global/topics/44899/events/225149)
